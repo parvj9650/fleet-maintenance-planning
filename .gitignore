@@ -1,0 +1,26 @@
+# Competition data (download it from Kaggle, do not commit it)
+data/*
+!data/.gitkeep
+
+# Files the notebooks generate
+outputs/
+catboost_info/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Credentials
+.env
+kaggle.json
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
